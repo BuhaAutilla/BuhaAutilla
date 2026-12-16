@@ -3,6 +3,8 @@
 **Data Analyst · SQL, Python & Power BI**  
 Valparaíso Region, Chile · Open to fully remote roles · English, Spanish, Russian
 
+[**Explore my portfolio →**](https://buhaautilla.github.io/BuhaAutilla/)
+
 I investigate why numbers change. Sometimes the answer is in customer behavior. Sometimes a migration left orders without a customer.
 
 I’ve worked on Java microservices, modeled AWS costs for a voicebot and run a digital shop on Etsy. My background in psychology and graphic design shapes how I study behavior and explain findings.

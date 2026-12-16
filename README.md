@@ -1,24 +1,20 @@
-# Larysa Yanushchyk
+# Hi, I’m Larysa Yanushchyk
 
 **Data Analyst · SQL, Python & Power BI**  
 Valparaíso Region, Chile · Open to fully remote roles · English, Spanish, Russian
 
-[**Explore my portfolio →**](https://buhaautilla.github.io/BuhaAutilla/)
+When conversion drops, I want to know what changed. Are different people visiting? Where do they leave the checkout flow? Are we still counting purchases the same way?
 
-I investigate why numbers change. Sometimes the answer is in customer behavior. Sometimes a migration left orders without a customer.
+My background in psychology shapes how I study customer behavior. As a full-stack developer, I learned to trace errors through application logs and check data after migrations. Years in graphic design taught me how to make the most important comparison easy to see.
 
-I’ve worked on Java microservices, modeled AWS costs for a voicebot and run a digital shop on Etsy. My background in psychology and graphic design shapes how I study behavior and explain findings.
+## Focus areas
 
-## Selected work
+- **Product analytics** — conversion funnels, retention cohorts and A/B testing
+- **Business intelligence** — KPI definitions, dashboard design and reporting automation
+- **Data quality** — migration checks, reconciliation and root cause analysis
 
-| Project | What I found or built | Tools |
-| --- | --- | --- |
-| [CRM migration audit](https://github.com/BuhaAutilla/ai-assisted-data-migration-powerbi) | In a synthetic CRM dataset, flagged 544 critical issues, including 264 orders linked to customers missing from the target system. | Power BI, DAX, SQL, Python |
-| [Checkout experiment](https://github.com/BuhaAutilla/ab-test-checkout-flow-analysis) | In a simulated A/B test, conversion rose from 26.79% to 30.68%. Average order value barely moved. | Python, SciPy, statsmodels |
-| [Online retail](https://github.com/BuhaAutilla/sql-online-retail-performance-analysis) | Traced revenue, repeat purchases and regional demand across 19,960 orders. | PostgreSQL, pandas |
-| [Customer retention](https://github.com/BuhaAutilla/customer-retention-cohort-analysis) | Measured repeat purchasing by acquisition cohort. Average retention was 20.6% in the month after acquisition. | Python, pandas |
-| [Customer segmentation](https://github.com/BuhaAutilla/customer-segmentation-analysis) | Identified four spending profiles and compared spending across income groups. | Python, scikit-learn |
-| [Robotics telemetry](https://github.com/BuhaAutilla/ai-robotics-telemetry-workflow) | Designed a conceptual workflow for processing sensor data from a quadruped robot. | Edge computing, data pipelines |
+## Tools
 
-[LinkedIn](https://www.linkedin.com/in/larysay/) · [Email](mailto:buha.autilla@gmail.com) · [Google Cloud skill badges](https://partner.skills.google/public_profiles/dc453428-84c2-4576-bf16-9ae064072a0f)
+PostgreSQL · Python (pandas, SciPy, scikit-learn) · Power BI (DAX, Power Query) · Excel · Jupyter · Git
 
+[**Explore my portfolio →**](https://buhaautilla.github.io/BuhaAutilla/) · [LinkedIn](https://www.linkedin.com/in/larysay/) · [Email](mailto:buha.autilla@gmail.com) · [Google Cloud skill badges](https://partner.skills.google/public_profiles/dc453428-84c2-4576-bf16-9ae064072a0f)
